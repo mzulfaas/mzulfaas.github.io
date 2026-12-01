@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>mzulfaas — Muhamad Zulfa Assyfa | Software Engineer &amp; Digital Products</title>
+  <meta name="description" content="Official portfolio of mzulfaas (Muhamad Zulfa Assyfa). Software Engineer building Flutter mobile apps, C# ASP.NET Core APIs, Python data pipelines, and commercial developer kits." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://mzulfaas.github.io/" />
+  <meta property="og:title" content="mzulfaas — Muhamad Zulfa Assyfa | Software Engineer" />
+  <meta property="og:description" content="Flutter, C# ASP.NET Core, Python data pipelines, open-source kits, Gumroad tools, and Amazon Kindle author." />
+  <meta property="og:url" content="https://mzulfaas.github.io/" />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhamad Zulfa Assyfa",
+    "alternateName": "mzulfaas",
+    "url": "https://mzulfaas.github.io/",
+    "jobTitle": "Software Engineer",
+    "sameAs": [
+      "https://github.com/mzulfaas",
+      "https://mzulfaas.gumroad.com",
+      "https://www.threads.com/@mzulfaas",
+      "https://www.linkedin.com/in/muhamadzulfa",
+      "https://www.amazon.com/dp/B0HSQJFPGZ"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #090b10;
+      --surface: #131624;
+      --surface-2: #1c2033;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #6c5ce7;
+      --accent-light: #a29bfe;
+      --green: #00b894;
+      --amber: #fdcb6e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background-image: linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 48px 24px 80px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 16px; margin-bottom: 56px; padding-bottom: 24px; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-family: "Menlo", monospace; font-weight: 800; font-size: 18px; color: var(--accent-light); }
+    .nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; color: var(--muted); }
+    .nav a:hover { color: var(--text); }
+    .hero { margin-bottom: 64px; }
+    .badge {
+      display: inline-block; font-family: "Menlo", monospace; font-size: 12px; font-weight: 700;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(0, 184, 148, 0.14); color: var(--green); border: 1px solid rgba(0, 184, 148, 0.35);
+      margin-bottom: 20px;
+    }
+    h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 800; line-height: 1.12; letter-spacing: -1.2px; margin-bottom: 16px; }
+    .subtitle { font-size: 19px; color: var(--muted); max-width: 720px; margin-bottom: 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    section { margin-bottom: 64px; }
+    h2 { font-size: 24px; font-weight: 800; margin-bottom: 8px; }
+    .sec-desc { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 22px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 8px; }
+    .stack { font-family: "Menlo", monospace; font-size: 11px; color: var(--accent-light); background: rgba(108,92,231,0.16); padding: 4px 10px; border-radius: 999px; }
+    .price { font-family: "Menlo", monospace; font-size: 13px; font-weight: 800; color: var(--green); }
+    .card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+    .card-links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 13px; font-weight: 700; }
+    .link-pill { padding: 7px 12px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border); }
+    .link-pill.buy { background: rgba(0, 184, 148, 0.16); color: var(--green); border-color: rgba(0, 184, 148, 0.35); }
+    .book-box {
+      background: linear-gradient(135deg, #131624, #1a1f36); border: 1px solid rgba(253, 203, 110, 0.35);
+      border-radius: 18px; padding: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    footer {
+      border-top: 1px solid var(--border); padding-top: 28px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      color: var(--muted); font-size: 13px; font-family: "Menlo", monospace;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">@mzulfaas</div>
+      <nav class="nav">
+        <a href="#projects">Open-Source Kits</a>
+        <a href="#store">Digital Products</a>
+        <a href="#book">Amazon Book</a>
+        <a href="https://github.com/mzulfaas" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://mzulfaas.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
+        <a href="https://www.threads.com/@mzulfaas" target="_blank" rel="noopener">Threads</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="badge">● AVAILABLE FOR REMOTE ENGINEERING &amp; DIGITAL PRODUCTS</div>
+      <h1>Muhamad Zulfa Assyfa (<span style="color:#a29bfe;">mzulfaas</span>)</h1>
+      <p class="subtitle">
+        Software Engineer building cross-platform <strong>Flutter</strong> apps, resilient <strong>C# ASP.NET Core</strong> APIs, and zero-dependency <strong>Python</strong> data pipelines with AI-accelerated delivery.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://mzulfaas.gumroad.com" target="_blank" rel="noopener">Browse Gumroad Storefront</a>
+        <a class="btn btn-secondary" href="https://github.com/mzulfaas" target="_blank" rel="noopener">Explore GitHub (mzulfaas)</a>
+        <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HSQJFPGZ" target="_blank" rel="noopener">Kindle Book ($9.99)</a>
+      </div>
+    </div>
+
+    <section id="projects">
+      <h2>Flagship Open-Source Kits</h2>
+      <p class="sec-desc">Test-verified full-stack software systems on GitHub with commercial starter bundles on Gumroad.</p>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="stack">Flutter • C# .NET 11</span><span class="price">11/11 Tests</span></div>
+            <h3>EventCommerceKit</h3>
+            <p>All-in-one event ticketing, merch bundles, real-time <code>?ref=</code> affiliate ledger, and Flutter QR door scanner.</p>
+          </div>
+          <div class="card-links">
+            <a class="link-pill" href="https://github.com/mzulfaas/event-commerce-kit" target="_blank" rel="noopener">GitHub</a>
+            <a class="link-pill buy" href="https://mzulfaas.gumroad.com/l/tnxxnh" target="_blank" rel="noopener">Bundle ($49)</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="stack">Flutter • C# .NET 11</span><span class="price">6/6 Tests</span></div>
+            <h3>AI Invoice &amp; ERP Scanner</h3>
+            <p>Field-ready invoice &amp; delivery note scanner with structured JSON extraction, SHA-256 duplicate guard, and ERP sync.</p>
+          </div>
+          <div class="card-links">
+            <a class="link-pill" href="https://github.com/mzulfaas/ai-invoice-scanner-kit" target="_blank" rel="noopener">GitHub</a>
+            <a class="link-pill buy" href="https://mzulfaas.gumroad.com/l/lwuqti" target="_blank" rel="noopener">Bundle ($39)</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="stack">Python 0-Dep • Flutter</span><span class="price">4/4 Tests</span></div>
+            <h3>PriceWatch Kit</h3>
+            <p>Cross-retailer GTIN/MPN/title matching, SHA-256 delta-cached polling, and Flutter target-price alert watchlist.</p>
+          </div>
+          <div class="card-links">
+            <a class="link-pill" href="https://github.com/mzulfaas/price-watch-kit" target="_blank" rel="noopener">GitHub</a>
+            <a class="link-pill buy" href="https://mzulfaas.gumroad.com/l/twopai" target="_blank" rel="noopener">Bundle ($39)</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="stack">Flutter • C# .NET 11</span><span class="price">10/10 Tests</span></div>
+            <h3>CatalogKit</h3>
+            <p>Offline-resilient Material 3 retail catalog, express checkout, atomic stock deduction, and 35s Playwright demo.</p>
+          </div>
+          <div class="card-links">
+            <a class="link-pill" href="https://github.com/mzulfaas/flutter-aspnet-catalog-kit" target="_blank" rel="noopener">GitHub</a>
+            <a class="link-pill buy" href="https://mzulfaas.gumroad.com" target="_blank" rel="noopener">Storefront</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="store">
+      <h2>Digital Datasets, Scrapers &amp; Video Kits</h2>
+      <p class="sec-desc">Instant digital downloads available on <a href="https://mzulfaas.gumroad.com" style="color:#a29bfe;text-decoration:underline;">mzulfaas.gumroad.com</a>.</p>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="stack">Python 0-Dep</span><span class="price">$29</span></div>
+            <h3>Production Python Scraper &amp; Anti-Bot Boilerplate</h3>
+            <p>RFC 8942 Sec-Ch-Ua client hints, jittered 429 retry backoff, and SQLite SHA-256 deduplication.</p>
+          </div>
+          <div class="card-links"><a class="link-pill buy" href="https://mzulfaas.gumroad.com/l/xlxvnb" target="_blank" rel="noopener">Get on Gumroad</a></div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="stack">Google Flow • FFmpeg</span><span class="price">$19</span></div>
+            <h3>AI Video Production Kit (9:16 UGC &amp; Reels)</h3>
+            <p>24s 3-scene camera/lighting/foley prompt library and one-command FFmpeg 1080x1920 (-14 LUFS) mastering script.</p>
+          </div>
+          <div class="card-links"><a class="link-pill buy" href="https://mzulfaas.gumroad.com/l/hlvuhi" target="_blank" rel="noopener">Get on Gumroad</a></div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="stack">CSV • JSON • Python</span><span class="price">Gumroad</span></div>
+            <h3>Amazon Appstore &amp; B2B Intelligence Datasets</h3>
+            <p>Verified Amazon Appstore dataset + scraper, 600 US TikTok Shop creators ($39), and 1,032 Dutch B2B HQs ($29).</p>
+          </div>
+          <div class="card-links">
+            <a class="link-pill buy" href="https://mzulfaas.gumroad.com/l/popggd" target="_blank" rel="noopener">Appstore</a>
+            <a class="link-pill buy" href="https://mzulfaas.gumroad.com/l/qkqxtp" target="_blank" rel="noopener">TikTok DB</a>
+            <a class="link-pill buy" href="https://mzulfaas.gumroad.com/l/nsnkdj" target="_blank" rel="noopener">NL B2B</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="book">
+      <div class="book-box">
+        <div style="max-width:650px;">
+          <div class="stack" style="background:rgba(253,203,110,0.16);color:#fdcb6e;margin-bottom:10px;display:inline-block;">AMAZON KINDLE &amp; PAPERBACK</div>
+          <h2 style="margin-bottom:8px;">Production Web Scraping &amp; Resilient Data Pipelines</h2>
+          <p style="color:var(--muted);font-size:15px;">The architectural blueprint for building high-throughput, bot-resilient crawlers and zero-dependency data engines in Python. Available worldwide on Amazon Kindle ($9.99 / Kindle Unlimited).</p>
+        </div>
+        <a class="btn btn-primary" style="background:#f59e0b;color:#090b10;" href="https://www.amazon.com/dp/B0HSQJFPGZ" target="_blank" rel="noopener">View on Amazon →</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Muhamad Zulfa Assyfa (mzulfaas)</span>
+      <span>GitHub • Gumroad • Amazon KDP • Threads @mzulfaas</span>
+    </footer>
+  </div>
+</body>
+</html>
